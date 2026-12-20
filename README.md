@@ -1,0 +1,17 @@
+# Creator Payment Rail Diversification Planner
+
+Author: Aryanmouli Cherupalli
+
+Plans payment diversification so one frozen account cannot stop creator income: rails, reserves, records.
+
+## What this skill does
+
+Plans payment diversification so one frozen account cannot stop creator income: rails, reserves, records.
+
+## How to use it
+
+Install this skill in your skills library and trigger it by name, or with `/creator-payment-rail-diversification-planner`. Ask `/creator-payment-rail-diversification-planner help` to hear what it does without running it. It works from details you supply and shows its working from those details.
+
+## License
+
+See LICENSE.txt. This skill is sold for the buyer personal use only and may not be redistributed.
